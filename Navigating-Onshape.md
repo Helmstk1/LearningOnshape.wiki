@@ -1,6 +1,10 @@
 # Navigating Onshape
 [Here's a link to the course I'm taking](https://learn.onshape.com/learn/course/fundamentals-navigating-onshape)
+
 Bolded text is my emphasis or personal notes I've added to the key takeaways.
+
+For the sections I found REALLY helpful, I've provided a link to the video.
+
 ## 1: Getting Started
 ### 1.1: The Documents Page
 * View, organize and manage your Documents on the Documents page.
@@ -16,7 +20,7 @@ Bolded text is my emphasis or personal notes I've added to the key takeaways.
 * A Part Studio is an environment where you can model one or more parts.
 * Assemblies are used to define motion between parts.
 * There is not a save button in Onshape; **every action is automatically saved.**
-### 2.2 Onshape Part Studios
+### 2.2 [Onshape Part Studios](https://learn.onshape.com/learn/course/fundamentals-navigating-onshape/onshape-documents/onshape-part-studios)
 * Part Studios are used to create one or more parts using sketches and features.
 * The features in the Feature List are the building blocks used to create each part.
 * The shortcut key to hide and show all planes at once in the P key.
